@@ -77,9 +77,15 @@ app.get('/paodemel', async (req, res) => {
     }
 });
 
+// Define a porta do servidor
+const PORT = process.env.PORT || 3001;
 
-
-
-app.listen(port, () => { //Faz o servidor começar a funcionar.
-    console.log(`Servidor rodando na porta ${port}`);
+// Inicia o servidor
+app.listen(PORT, () => {
+    console.log('\n========================================');
+    console.log('   CATÁLOGO DE DOCES - SERVIDOR ONLINE');
+    console.log('========================================');
+    console.log(`\nAcesse: http://localhost:${PORT}`);
+    console.log('\nPressione Ctrl + C para encerrar.');
+    console.log('========================================\n');
 });
