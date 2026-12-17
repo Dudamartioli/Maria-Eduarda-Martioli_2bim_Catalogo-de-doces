@@ -1,6 +1,5 @@
-no postgresql
-
-Crie um banco de dados chamado trabalho-dw1-2bimestre
+--no postgresql
+--Crie um banco de dados chamado trabalho-dw1-2bimestre
 
 DROP TABLE IF EXISTS public.categorias, public.doces;
 
